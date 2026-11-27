@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Itens de Solução/">
+    <File Path="docker-compose.yml" />
+  </Folder>
+  <Project Path="Api.Mensagem/Api.Mensagens.csproj" />
+  <Project Path="Api.Operacoes/Api.Operacoes.csproj" />
+  <Project Path="Api.Suporte/Api.Suporte.csproj" />
+</Solution>
